@@ -66,41 +66,28 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
   </picture>
 </p>
 
-
 <!-- studio:repos -->
 <h2 align="center">Featured projects</h2>
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/EmilianoPerezz/Abuelo-Guia"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-dark.svg?v=2" />
-        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-light.svg?v=2" alt="Abuelo-Guia" />
-      </picture></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/EmilianoPerezz/IncluApp-Practica8"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-dark.svg?v=2" />
-        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-light.svg?v=2" alt="IncluApp-Practica8" />
-      </picture></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/EmilianoPerezz/Gitfolio"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-dark.svg?v=2" />
-        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-light.svg?v=2" alt="Gitfolio" />
-      </picture></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/EmilianoPerezz/Apex-Garage"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-dark.svg?v=2" />
-        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-light.svg?v=2" alt="Apex-Garage" />
-      </picture></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/EmilianoPerezz/Abuelo-Guia"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-dark.svg?v=3" />
+    <img width="48%" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-light.svg?v=3" alt="Abuelo-Guia" />
+  </picture></a><a href="https://github.com/EmilianoPerezz/IncluApp-Practica8"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-dark.svg?v=3" />
+    <img width="48%" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-light.svg?v=3" alt="IncluApp-Practica8" />
+  </picture></a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/EmilianoPerezz/Gitfolio"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-dark.svg?v=3" />
+    <img width="48%" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-light.svg?v=3" alt="Gitfolio" />
+  </picture></a><a href="https://github.com/EmilianoPerezz/Apex-Garage"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-dark.svg?v=3" />
+    <img width="48%" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-light.svg?v=3" alt="Apex-Garage" />
+  </picture></a>
+</p>
 
 <!-- studio:langs+streak -->
 <p align="center">
