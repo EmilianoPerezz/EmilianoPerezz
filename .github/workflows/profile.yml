@@ -181,7 +181,7 @@ jobs:
                 function repo(r, o, p) {
                   const W = 400
                   const desc = wrap(r.description || 'No description.', 56).slice(0, 3)
-                  const H = 112 + desc.length * 18
+                  const H = 166
                   const name = (o.showOwner && r.owner ? r.owner + '/' : '') + (r.name || '')
                   const foot = H - 22
                   const lang = r.language ? '<circle cx="30" cy="' + (foot - 4) + '" r="6" fill="' + (r.color || p.muted) + '"/><text x="42" y="' + foot + '" font-size="12" fill="' + p.fg + '">' + esc(r.language) + '</text>' : ''
