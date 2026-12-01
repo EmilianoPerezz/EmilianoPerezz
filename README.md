@@ -20,6 +20,7 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
 - 🚀 Focused on building functional, scalable, and secure solutions.
 - 📍 Based in Mexico.
 
+
 </td>
   </tr>
 </table>
