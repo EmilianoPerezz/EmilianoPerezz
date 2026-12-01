@@ -20,17 +20,14 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
 - 🚀 Focused on building functional, scalable, and secure solutions.
 - 📍 Based in Mexico.
 
-<img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/spacer.svg" width="854" height="1" alt="" />
-
-<img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/spacer.svg" width="854" height="1" alt="" />
 </td>
   </tr>
 </table>
 
 <!-- studio:socials -->
 <p align="center">
-  <a href="https://emilianoperezz.github.io/Gitfolio/"><img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/emiliano-perez-0287942a7/"><img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://emilianoperezz.github.io/Gitfolio"><img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/emiliano-perez-0287942a7"><img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" /></a>
   <a href="mailto:emi.jpmz@gmail.com"><img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/badge-email-flat-square.svg?style=flat-square" alt="Email" /></a>
 </p>
 
@@ -113,5 +110,5 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
 
 <!-- studio:visitor -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EmilianoPerezz&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=EmilianoPerezz&label=Profile%20views&color=8250df&style=flat-square" alt="Profile views" />
 </p>
