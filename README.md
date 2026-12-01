@@ -66,27 +66,41 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
   </picture>
 </p>
 
+
 <!-- studio:repos -->
 <h2 align="center">Featured projects</h2>
 
-<p align="center">
-  <a href="https://github.com/EmilianoPerezz/Abuelo-Guia"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-dark.svg?username=EmilianoPerezz&repo=Abuelo-Guia" />
-    <img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-light.svg?username=EmilianoPerezz&repo=Abuelo-Guia" alt="Abuelo-Guia" />
-  </picture></a>
-  <a href="https://github.com/EmilianoPerezz/IncluApp-Practica8"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-dark.svg?username=EmilianoPerezz&repo=IncluApp-Practica8" />
-    <img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-light.svg?username=EmilianoPerezz&repo=IncluApp-Practica8" alt="IncluApp-Practica8" />
-  </picture></a>
-  <a href="https://github.com/EmilianoPerezz/Gitfolio"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-dark.svg?username=EmilianoPerezz&repo=Gitfolio" />
-    <img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-light.svg?username=EmilianoPerezz&repo=Gitfolio" alt="Gitfolio" />
-  </picture></a>
-  <a href="https://github.com/EmilianoPerezz/Apex-Garage"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-dark.svg?username=EmilianoPerezz&repo=Apex-Garage" />
-    <img src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-light.svg?username=EmilianoPerezz&repo=Apex-Garage" alt="Apex-Garage" />
-  </picture></a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/EmilianoPerezz/Abuelo-Guia"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-dark.svg?v=2" />
+        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-abuelo-guia-light.svg?v=2" alt="Abuelo-Guia" />
+      </picture></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/EmilianoPerezz/IncluApp-Practica8"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-dark.svg?v=2" />
+        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-incluapp-practica8-light.svg?v=2" alt="IncluApp-Practica8" />
+      </picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/EmilianoPerezz/Gitfolio"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-dark.svg?v=2" />
+        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-gitfolio-light.svg?v=2" alt="Gitfolio" />
+      </picture></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/EmilianoPerezz/Apex-Garage"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-dark.svg?v=2" />
+        <img width="400" height="166" src="https://raw.githubusercontent.com/EmilianoPerezz/EmilianoPerezz/main/profile-assets/card-repo-apex-garage-light.svg?v=2" alt="Apex-Garage" />
+      </picture></a>
+    </td>
+  </tr>
+</table>
+
 
 <!-- studio:langs+streak -->
 <p align="center">
