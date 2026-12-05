@@ -1,7 +1,7 @@
 <!-- studio:settings user=EmilianoPerezz theme=auto hl=2 border=hide light=github-light -->
 
 <!-- studio:header -->
-<h1 align="center">Hi, I'm ManguitoDev 👋</h1>
+<h1 align="center">Hi, I'm Emiliano Perez 👋</h1>
 
 <p align="center">Full-Stack Development &amp; Databases</p>
 
