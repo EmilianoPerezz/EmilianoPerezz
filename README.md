@@ -3,7 +3,7 @@
 <!-- studio:header -->
 <h1 align="center">Hi, I'm Emiliano Perez 👋</h1>
 
-<p align="center">Full-Stack Development &amp; Databases</p>
+<p align="center">Full-Stack Development &amp; Databases, Mérida, Yucatán, Mexico.</p>
 
 <!-- studio:split w=a -->
 <table>
