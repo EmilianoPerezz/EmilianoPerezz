@@ -3,7 +3,7 @@
 <!-- studio:header -->
 <h1 align="center">Hi, I'm Emiliano Perez 👋</h1>
 
-<p align="center">Full-Stack Development &amp; Databases | Mérida, Yucatán, Mexico.</p>
+<p align="center">Full-Stack Development &amp; Databases</p>
 
 <!-- studio:split w=a -->
 <table>
@@ -18,7 +18,7 @@ I'm a Computer Systems Engineering student from Mexico, passionate about softwar
 - 🗄️ Interested in backend development and database architecture.
 - 🌱 Continuously learning new technologies and software engineering practices.
 - 🚀 Focused on building functional, scalable, and secure solutions.
-- 📍 Based in Mexico.
+- 📍 Based in Mérida, Yucatán, Mexico.
 
 
 </td>
